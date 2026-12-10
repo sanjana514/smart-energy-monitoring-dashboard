@@ -83,9 +83,3 @@ Dashboard screenshots, historical graphs, hardware setup, and data collection ev
 - Automated energy budgeting and consumption alerts.
 - Extended historical analytics and reporting.
 
----
-
-**Developed by Sanjana Kazi Supti**
-
-B.Sc. in Computer Science and Engineering  
-East West University
